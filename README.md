@@ -34,4 +34,6 @@
 
 This repository provides the current published Persian lecture notes in PDF format. An English edition may be added in the future.
 
+Send your comments to shahram.khazaei@gmail.com
+
 © Shahram Khazaei. All rights reserved.
